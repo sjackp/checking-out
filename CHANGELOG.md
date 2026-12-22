@@ -2,7 +2,7 @@
 
 ## v0.4.1
 
-First release! The Starlet Motel is open again, and room 06 is your safehouse for both Jason and Lucia. The pool, lights and reception are back too.
+First release. Restores the Starlet Motel after it’s boarded up and gives you room 06 back as a safehouse for Jason and Lucia. The pool, outside lights and reception are back too.
 
 **Before you install:** Make a copy of your save.
 

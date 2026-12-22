@@ -2,9 +2,7 @@
 
 # Checking Out – Chapter 2 Safehouse Restored
 
-After Chapter 2, the Starlet Motel gets boarded up and you lose your room. This mod gives it back.
-
-Room 06 is your safehouse again, for both Jason and Lucia. The pool is back, the sign is lit, and the boards and police tape are gone.
+The Starlet Motel gets boarded up after Chapter 2 and you lose room 06 as a safehouse. This mod restores the motel and gives you the safehouse back in later chapters.
 
 [**Download**](https://github.com/sjackp/checking-out/releases/latest) · [Install](#install) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/H2VmPuv2kh) · [Fluxer](https://fluxer.gg/Z0qk4uIE)
 
@@ -16,6 +14,13 @@ Room 06 is your safehouse again, for both Jason and Lucia. The pool is back, the
 
 > [!WARNING]
 > **Don’t just delete this mod.** Turn it off in the game, save, close the game, then delete it. If you skip this, the safehouse icon may stay on your map. [How to remove it](#remove-it)
+
+## What this mod does
+- **Gives you room 06 back as a safehouse,** with the safehouse icon on your map. Jason and Lucia can both use the bed and wardrobe.
+- **Restores the motel grounds.** It removes the boards and police tape and brings the pool back.
+- **Turns the lights back on.** The outside lights run from 18:00 to 06:00 and the sign is always lit.
+- **Opens the reception and cleans it up.** The ATM inside may not work.
+- **Works by itself.** The motel comes back shortly after your save loads.
 
 ## What you need
 
@@ -30,18 +35,6 @@ You don’t need ViceHook or VISE.
 3. Close the game if it’s running.
 4. Unzip the download and copy `Starlet.dll` into that folder.
 5. Start the game and load your save.
-
-## What’s back
-
-The motel reopens by itself shortly after your save loads.
-
-**Room 06.** It’s your safehouse again, with a working bed and wardrobe for both Jason and Lucia.
-
-**The grounds.** The boards and police tape are gone, and the pool is back.
-
-**The lights.** The outside lights run from 18:00 to 06:00. The sign is always lit.
-
-**The reception.** It’s open and cleaned up. This happens while you’re outside, so step out for a moment if it still looks wrecked. The ATM inside may not work.
 
 <!-- photos -->
 ![The Starlet Motel pool and rooms by day and night](images/grid-starlet.jpg)
@@ -63,6 +56,7 @@ You don’t need these for normal play.
 ## If something is wrong
 
 - **The motel is still boarded up.** Look for `Starlet.log` in your mods folder. No log means the launcher didn’t load the mod, so check that **Native mods** is on.
+- **The reception still looks wrecked.** It gets cleaned up while you’re outside, so step out for a moment.
 - **The safehouse icon is still there after removing the mod.** Go back to the copy of your save.
 
 ## Remove it
