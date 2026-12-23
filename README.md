@@ -4,7 +4,7 @@
 
 The Starlet Motel gets boarded up after Chapter 2 and you lose room 06 as a safehouse. This mod restores the motel and gives you the safehouse back in later chapters.
 
-[**Download**](https://github.com/sjackp/checking-out/releases/latest) · [Install](#install) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/H2VmPuv2kh) · [Fluxer](https://fluxer.gg/Z0qk4uIE)
+[**Download**](https://github.com/sjackp/checking-out/releases/latest) · [Install](#install) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/uFNfZY4MCX) · [Fluxer](https://fluxer.gg/YsZkVK3l)
 
 </div>
 
@@ -78,11 +78,11 @@ I tested it on Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2. Other
 
 ## Report a problem
 
-Post in **#feedback** on [Discord](https://discord.gg/H2VmPuv2kh) or [Fluxer](https://fluxer.gg/Z0qk4uIE). Say who you were playing and what happened, and attach `Starlet.log` from your mods folder. Copy it before you start the game again, because each launch starts a new log.
+Post in **#feedback** on [Discord](https://discord.gg/uFNfZY4MCX) or [Fluxer](https://fluxer.gg/YsZkVK3l). Say who you were playing and what happened, and attach `Starlet.log` from your mods folder. Copy it before you start the game again, because each launch starts a new log.
 
 ## Source code
 
-The source isn't public. If you're a modder and want to use something from this mod, ask me on Discord (https://discord.gg/H2VmPuv2kh). I'm usually happy to help if you credit and link the mod.
+The source isn't public. If you're a modder and want to use something from this mod, ask me on Discord (https://discord.gg/uFNfZY4MCX). I'm usually happy to help if you credit and link the mod.
 
 ## Credits
 
