@@ -86,4 +86,4 @@ The source isn't public. If you're a modder and want to use something from this 
 
 ## Credits
 
-Includes adapted [ViceHook](https://github.com/0x000NULL/vicehook) code by Ethan Aldrich, [MinHook](https://github.com/TsudaKageyu/minhook) by Tsuda Kageyu, and native declarations based on the GTA VI NativeDB. Their licenses are in the `licenses` folder. This is an independent mod with no affiliation with Rockstar Games.
+Includes adapted [ViceHook](https://github.com/0x000NULL/vicehook) code by Ethan Aldrich, [MinHook](https://github.com/TsudaKageyu/minhook) by Tsuda Kageyu, and native declarations based on the GTA VI NativeDB. Their licenses are in the `licenses` folder. This is an independent mod with no affiliation with the makers of GTA VI.
