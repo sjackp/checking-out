@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.4.2
+
+- Fixed the mod not starting on larp-more-better 0.9.
+
+**To update:** Close the game and replace `Starlet.dll`.
+
 ## v0.4.1
 
 First release. Restores the Starlet Motel after it’s boarded up and gives you room 06 back as a safehouse for Jason and Lucia. The pool, outside lights and reception are back too.
